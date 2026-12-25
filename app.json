@@ -26,6 +26,10 @@
           "cameraPermission": "Linkora needs camera access when you choose to take a photo."
         }
       ]
-    ]
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    }
   }
 }
